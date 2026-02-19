@@ -1,0 +1,142 @@
+/* Section background */
+.events-section {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+.events-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.events-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.events-title {
+  font-size: 48px;
+  color: #0a0a0a;
+}
+
+.gold-italic {
+  color: #d4af37;
+  font-style: italic;
+}
+
+.events-subtitle {
+  color: #6b7280;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Event cards grid */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+/* Each card */
+.event-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Image */
+.event-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+
+.event-card:hover .event-image {
+  transform: scale(1.1);
+}
+
+/* Content */
+.event-content {
+  padding: 20px;
+}
+
+.event-content h3 {
+  font-size: 24px;
+  color: #0a0a0a;
+  margin-bottom: 10px;
+}
+
+.event-content p {
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+.event-content button {
+  padding: 10px 20px;
+  border: 2px solid #d4af37;
+  background: transparent;
+  color: #d4af37;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.event-content button:hover {
+  background: #d4af37;
+  color: #0a0a0a;
+}
+
+/* Shade Hall Highlight */
+.shade-hall {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.shade-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.shade-content {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.shade-content h3 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.shade-content button {
+  padding: 12px 24px;
+  background: #d4af37;
+  color: #0a0a0a;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.shade-content button:hover {
+  background: #b8860b;
+}

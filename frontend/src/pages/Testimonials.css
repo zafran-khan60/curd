@@ -1,0 +1,107 @@
+/* Section background and padding */
+.testimonials-section {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+/* Container max width */
+.testimonials-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Header styles */
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.testimonials-title {
+  font-size: 48px;
+  color: #0a0a0a;
+}
+
+.gold-italic {
+  color: #d4af37;
+  font-style: italic;
+}
+
+.testimonials-subtitle {
+  color: #6b7280;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* Slider adjustments */
+.slick-slider {
+  overflow: visible;
+}
+
+.slick-dots {
+  bottom: -30px;
+}
+
+.slick-dots li button:before {
+  color: #d4af37;
+  font-size: 12px;
+  opacity: 1;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #b8860b;
+}
+
+/* Each testimonial card */
+.testimonial-card {
+  border: 1px solid #e5e7eb;
+  padding: 40px 30px;
+  text-align: center;
+  background: #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Stars */
+.stars {
+  color: #d4af37;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Testimonial text */
+.testimonial-text {
+  color: #374151;
+  font-style: italic;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* User info */
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.testimonial-user img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-user h4 {
+  color: #0a0a0a;
+  margin-bottom: 4px;
+}
+
+.testimonial-user span {
+  font-size: 14px;
+  color: #6b7280;
+}

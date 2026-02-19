@@ -1,0 +1,48 @@
+.reservation-section {
+  background-color: #0A0A0A;
+  padding: 6rem 0;
+  text-align: center;
+}
+
+.reservation-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.reservation-heading {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.gold-italic {
+  color: #D4AF37;
+  font-style: italic;
+}
+
+.reservation-subtitle {
+  color: #9CA3AF;
+  font-size: 1.125rem;
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reservation-btn {
+  padding: 1rem 2.5rem;
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.reservation-btn:hover {
+  background-color: #D4AF37;
+  color: #0A0A0A;
+}

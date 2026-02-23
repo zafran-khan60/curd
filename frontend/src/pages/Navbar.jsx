@@ -1,10 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { ShoppingCart, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import Model from '../All_data/Model';
 import { Link } from 'react-router-dom';
 import './Navbar.css';
 
 const Navbar = ({ cart = [] }) => {
+
+  const [showModel, setShowModel] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -15,6 +18,14 @@ const Navbar = ({ cart = [] }) => {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+
+  const handleLoginClick = ()=> {
+    setIsMobileMenuOpen(false);
+    setShowModel(true);
+  }
+
+  const handlSubmit = ()=>{}
 
   return (
     <>
@@ -51,9 +62,9 @@ const Navbar = ({ cart = [] }) => {
                   <span className="cart-count">{cartItemCount}</span>
                 )}
               </Link>
-              <Link to="/contact" className="login-btn">
+              <h6 onClick={handleLoginClick} className="login-btn">
                 LOGIN
-              </Link>
+              </h6>
 
               <button
                 className="mobile-toggle"
@@ -82,10 +93,17 @@ const Navbar = ({ cart = [] }) => {
             <Link to="/shade-hall" onClick={() => setIsMobileMenuOpen(false)}>SHADE HALL</Link>
             <Link to="/about" onClick={() => setIsMobileMenuOpen(false)}>ABOUT</Link>
             <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>CONTACT</Link>
-            <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)}>LOGIN</Link>
+            <h
+            onClick={handleLoginClick}
+              // onClick={() =>
+              //    setIsMobileMenuOpen(false),
+              //    setShowModel(true)
+              //   }
+            >LOGIN</h>
           </motion.div>
         )}
       </AnimatePresence>
+       {showModel && (<Model onClose={() => setShowModel(false)} onSubmit={handlSubmit} />)}
     </>
   );
 };

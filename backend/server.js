@@ -13,7 +13,7 @@ app.use(cors({
     origin: process.env.FRONTEND_URL,
     credentials: true
 }))
-
+ 
 
 import authRoutes from './routes/auth.routes.js'
 app.use('/', authRoutes)
@@ -23,7 +23,7 @@ app.use('/', authRoutes)
 app.get('/me', (req, res) => {
     res.send('welcome to backend')
 })
-
+ 
 
 app.listen(3000, () => {
     console.log('backend is runing in port : 3000')
